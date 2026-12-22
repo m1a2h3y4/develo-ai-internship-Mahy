@@ -3,7 +3,8 @@ def test_python_runs():
 
 
 def test_string():
-    assert "AI" == "AI"
+    word = "AI"
+    assert word == "AI"
 
 
 def test_list():
@@ -12,9 +13,10 @@ def test_list():
 
 
 def test_boolean():
-    assert True
+    result = True
+    assert result
 
 
 def test_dictionary():
-    student = {"name": "mahy"}
-    assert student["name"] == "mahy"
+    student = {"name": "Lamis"}
+    assert student["name"] == "Lamis"
